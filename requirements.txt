@@ -1,0 +1,13 @@
+torch
+torchvision
+torchmetrics
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+tqdm
+jupyter
+datasets
+nltk
+sacrebleu
